@@ -6,7 +6,7 @@ facebook: https://www.facebook.com/ICE-ROLL-567834740409017/?modal=admin_todo_to
 
 y ice.cream.rolls.col@gmail.com
 
-![](![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjZg8fD66jiAhVxpVkKHU_PCZYQjRx6BAgBEAU&url=https%3A%2F%2Fwww.cronista.com%2Fpyme%2Fgarage%2FLos-helados-en-rollito-llegaron-al-pais-20171130-0001.html&psig=AOvVaw07k0ZVSQeTBN96ltj0p3Vm&ust=1558397769472919))
+![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjZg8fD66jiAhVxpVkKHU_PCZYQjRx6BAgBEAU&url=https%3A%2F%2Fwww.cronista.com%2Fpyme%2Fgarage%2FLos-helados-en-rollito-llegaron-al-pais-20171130-0001.html&psig=AOvVaw07k0ZVSQeTBN96ltj0p3Vm&ust=1558397769472919)
 
 también podrás encontrar eventos que realizaremos sobre los helados en rollos o como puede contribuir el helado a la salud propia y por que es bueno comer helado, aquí te dejo una pagina donde te damos razones del por que es bueno comer helado.
 
